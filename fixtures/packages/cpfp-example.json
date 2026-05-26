@@ -1,0 +1,6 @@
+{
+  "transactions": [
+    { "weight": 600, "vsize": 150, "feeSat": 100, "outputValuesSat": [100000], "signalsRbf": true },
+    { "weight": 400, "vsize": 100, "feeSat": 900, "outputValuesSat": [99000], "signalsRbf": true }
+  ]
+}

@@ -1,0 +1,4 @@
+services:
+  btcpolicy:
+    build: .
+    command: ["tx", "fixtures/tx/dust-low-fee.json"]

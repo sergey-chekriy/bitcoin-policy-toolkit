@@ -1,0 +1,9 @@
+{
+  "weight": 620,
+  "vsize": 155,
+  "feeSat": 620,
+  "inputCount": 1,
+  "outputCount": 2,
+  "outputValuesSat": [10000, 200000],
+  "signalsRbf": true
+}
